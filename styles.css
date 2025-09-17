@@ -1,0 +1,57 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;       
+    width: 100%;
+    min-height: 100vh;         
+    background-color: rgb(169, 172, 4);
+    text-align: center;
+}
+body{
+    background-color: rgb(155, 17, 17);
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+#input_personajes{
+    width: 70%;
+    height:30px;
+    border-radius: 10px;
+    font-size: x-large;
+    padding-left: 16px;
+    align-items: center;
+    font-family:'Times New Roman', Times, serif;
+}
+
+#button_search{
+    width: 40%;
+    height: 30px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-size: large;
+    align-items: center;
+    text-align: center;
+}
+
+#character-information{
+      width: 80%;
+      height: 500px;
+      background-color:  rgb(207, 170, 3);
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+     margin-left: 130px;
+      align-items: center;
+      
+      border-radius:9px;
+}
+
+#show-info{
+    width: 80%;
+    height: 80%;
+    align-items: center;
+    text-align: center;
+}
